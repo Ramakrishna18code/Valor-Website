@@ -1,0 +1,11 @@
+.project-empty{max-width:740px;margin:0 auto 90px;padding:40px 5vw;text-align:center;border:1px solid var(--line);background:var(--white)}
+.project-empty h2{font-size:clamp(2rem,4vw,3.2rem)}
+.project-empty p{line-height:1.6}
+.project-empty a{display:inline-block;padding:13px 18px;background:var(--forest);color:var(--white);border-radius:3px}
+.safety-topics details{margin-top:18px}
+.safety-topics summary{cursor:pointer;color:var(--forest);font-weight:700;list-style-position:inside}
+.safety-topics details[open] summary{margin-bottom:12px}
+.safety-topics ul{padding-left:22px;line-height:1.6}
+.safety-topics li+li{margin-top:9px}
+.safety-sources{padding:0 5vw 50px;color:var(--steel);font-size:13px}
+.safety-sources a{text-decoration:underline}

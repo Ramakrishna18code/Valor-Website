@@ -20,6 +20,8 @@ async function submitEnquiry(enquiry: Enquiry): Promise<string> {
 
 const phone = 'tel:+917799883994';
 const whatsapp = 'https://wa.me/917799883994?text=Hello%20Valor%20Lift%2C%20I%20need%20service%20support.';
+const whatsappBookingNumber = (import.meta.env.VITE_WHATSAPP_BUSINESS_NUMBER || '917799883994').replace(/\D/g, '');
+const whatsappBooking = `https://wa.me/${whatsappBookingNumber}?text=BOOK`;
 
 function EnquiryForm({ source, compact = false }: { source: Source; compact?: boolean }) {
   const [reference, setReference] = useState('');
@@ -56,5 +58,5 @@ function EnquiryForm({ source, compact = false }: { source: Source; compact?: bo
   </form>;
 }
 
-export function ServiceEnquiryPage() { return <section className="request-page"><span className="eyebrow">REQUEST A SERVICE VISIT</span><h1>Tell us what<br/><em>you need.</em></h1><p className="request-lead">Share your details and our team will get in touch.</p><EnquiryForm source="SERVICE" /></section>; }
+export function ServiceEnquiryPage() { return <section className="request-page"><span className="eyebrow">REQUEST A SERVICE VISIT</span><h1>Tell us what<br/><em>you need.</em></h1><p className="request-lead">Share your details and our team will get in touch.</p><p><a href={whatsappBooking}><Zap size={17}/> Request service on WhatsApp</a></p><EnquiryForm source="SERVICE" /></section>; }
 export function ContactEnquiryForm({ emergency = false }: { emergency?: boolean }) { return <EnquiryForm source={emergency ? 'EMERGENCY' : 'CONTACT'} compact />; }
