@@ -5,6 +5,9 @@ type Source = 'SERVICE' | 'CONTACT' | 'EMERGENCY';
 type Enquiry = { source: Source; name: string; phone: string; building?: string; serviceType?: string; message?: string };
 
 async function submitEnquiry(enquiry: Enquiry): Promise<string> {
+  if (import.meta.env.VITE_ENABLE_WEBSITE_ENQUIRIES !== 'true') {
+    throw new Error('Online enquiry submission is being configured. Please call Valor or use WhatsApp so the team can receive your request directly.');
+  }
   const origin = (import.meta.env.VITE_API_BASE_URL || '').replace(/\/$/, '');
   const response = await fetch(`${origin}/api/v1/public/website-enquiries`, {
     method: 'POST',

@@ -1,0 +1,224 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: website.spec.ts >> theme toggle switches and persists
+- Location: qa\website.spec.ts:54:1
+
+# Error details
+
+```
+Test timeout of 30000ms exceeded.
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=f1e2]:
+  - button "Switch to dark mode" [ref=f1e3] [cursor=pointer]:
+    - generic [ref=f1e6]: Dark
+  - generic [ref=f1e7]:
+    - generic [ref=f1e8]: Lift service enquiries
+    - link "+91 77998 83994" [ref=f1e10] [cursor=pointer]:
+      - /url: tel:+917799883994
+  - banner [ref=f1e11]:
+    - link "V VALOR LIFT SERVICE & MAINTENANCE" [ref=f1e12] [cursor=pointer]:
+      - /url: ""
+      - generic [ref=f1e13]: V
+      - strong [ref=f1e14]:
+        - text: VALOR
+        - generic [ref=f1e15]: LIFT SERVICE & MAINTENANCE
+    - navigation [ref=f1e16]:
+      - link "Home" [ref=f1e17] [cursor=pointer]:
+        - /url: ""
+      - link "About" [ref=f1e18] [cursor=pointer]:
+        - /url: about
+      - link "Services" [ref=f1e19] [cursor=pointer]:
+        - /url: services
+      - link "AMC" [ref=f1e20] [cursor=pointer]:
+        - /url: amc
+      - link "Projects" [ref=f1e21] [cursor=pointer]:
+        - /url: projects
+      - link "Safety center" [ref=f1e22] [cursor=pointer]:
+        - /url: safety
+      - link "Contact" [ref=f1e23] [cursor=pointer]:
+        - /url: contact
+    - generic [ref=f1e24]:
+      - button "Request service" [ref=f1e25] [cursor=pointer]
+      - link "Call now" [ref=f1e28] [cursor=pointer]:
+        - /url: tel:+917799883994
+  - main [ref=f1e31]:
+    - generic [ref=f1e32]:
+      - generic [ref=f1e35]:
+        - generic [ref=f1e36]: VALOR LIFT · LIFT SERVICE & MAINTENANCE
+        - heading [level=1] [ref=f1e37]:
+          - text: Vertical
+          - emphasis [ref=f1e38]: precision.
+        - paragraph [ref=f1e39]: Keeping people moving safely through smarter maintenance, responsive service and dependable engineering.
+        - generic [ref=f1e40]:
+          - button "Request service" [ref=f1e41] [cursor=pointer]
+          - button "Emergency help" [ref=f1e44] [cursor=pointer]
+      - generic [ref=f1e47]:
+        - generic [ref=f1e48]: "06"
+        - generic [ref=f1e49]: "05"
+        - generic [ref=f1e50]: "04"
+        - generic [ref=f1e51]: "03"
+        - generic [ref=f1e52]: "02"
+        - generic [ref=f1e53]: "01"
+        - strong [ref=f1e54]: G
+      - generic [ref=f1e55]: Explore our services
+    - generic [ref=f1e58]:
+      - generic [ref=f1e59]:
+        - text: SERVICE & MAINTENANCE
+        - heading [level=2] [ref=f1e60]:
+          - text: One direction.
+          - emphasis [ref=f1e61]: Up.
+      - paragraph [ref=f1e62]: Practical lift care, repair and modernization for buildings in Hyderabad.
+    - generic [ref=f1e63]:
+      - generic [ref=f1e64]:
+        - generic [ref=f1e65]:
+          - text: WHAT WE KEEP MOVING
+          - heading [level=2] [ref=f1e66]:
+            - text: Every floor.
+            - emphasis [ref=f1e67]: Every day.
+        - button "View all services" [ref=f1e68] [cursor=pointer]
+      - generic [ref=f1e71]:
+        - link "01 Maintenance Preventive care designed around uptime." [ref=f1e72]:
+          - generic [ref=f1e73]: "01"
+          - generic [ref=f1e74]:
+            - heading "Maintenance" [level=3] [ref=f1e75]
+            - paragraph [ref=f1e76]: Preventive care designed around uptime.
+        - link "02 Repair Rapid response when a lift stops." [ref=f1e79]:
+          - generic [ref=f1e80]: "02"
+          - generic [ref=f1e81]:
+            - heading "Repair" [level=3] [ref=f1e82]
+            - paragraph [ref=f1e83]: Rapid response when a lift stops.
+        - link "03 Modernization Future-ready upgrades for ageing systems." [ref=f1e86]:
+          - generic [ref=f1e87]: "03"
+          - generic [ref=f1e88]:
+            - heading "Modernization" [level=3] [ref=f1e89]
+            - paragraph [ref=f1e90]: Future-ready upgrades for ageing systems.
+        - link "04 Safety Inspection, testing and compliance." [ref=f1e93]:
+          - generic [ref=f1e94]: "04"
+          - generic [ref=f1e95]:
+            - heading "Safety" [level=3] [ref=f1e96]
+            - paragraph [ref=f1e97]: Inspection, testing and compliance.
+        - link "05 Installation Planning through commissioning." [ref=f1e100]:
+          - generic [ref=f1e101]: "05"
+          - generic [ref=f1e102]:
+            - heading "Installation" [level=3] [ref=f1e103]
+            - paragraph [ref=f1e104]: Planning through commissioning.
+        - link "06 Spare Parts Reliable components, properly fitted." [ref=f1e107]:
+          - generic [ref=f1e108]: "06"
+          - generic [ref=f1e109]:
+            - heading "Spare Parts" [level=3] [ref=f1e110]
+            - paragraph [ref=f1e111]: Reliable components, properly fitted.
+    - generic [ref=f1e114]:
+      - generic [ref=f1e115]:
+        - generic [ref=f1e116]: V
+        - generic [ref=f1e119]: DOOR SAFETY SENSOR
+        - generic [ref=f1e120]: LIFT CONTROLS
+        - generic [ref=f1e121]: SAFETY EQUIPMENT
+      - generic [ref=f1e122]:
+        - text: THE SAFETY CENTER
+        - heading "Safety is not a feature." [level=2] [ref=f1e123]: Safety is nota feature.
+        - heading "It is the foundation." [level=3] [ref=f1e124]
+        - paragraph [ref=f1e125]: Passenger safety guides how lift issues should be reported and reviewed.
+        - button "Explore safety center" [ref=f1e126] [cursor=pointer]
+    - generic [ref=f1e130]:
+      - text: EFFICIENT ENGINEERING
+      - heading [level=2] [ref=f1e131]:
+        - text: Engineering that
+        - emphasis [ref=f1e132]: respects the future.
+      - paragraph [ref=f1e133]: Discuss modernization options suited to your lift and building.
+      - button "Our approach" [ref=f1e134] [cursor=pointer]
+    - generic [ref=f1e137]:
+      - generic [ref=f1e138]:
+        - text: EMERGENCY HELP
+        - heading "Lift stopped?" [level=2] [ref=f1e139]
+        - paragraph [ref=f1e140]: If passengers are trapped, call Valor and local emergency services immediately. Do not force the doors open.
+      - generic [ref=f1e141]:
+        - link "Call Valor" [ref=f1e142] [cursor=pointer]:
+          - /url: tel:+917799883994
+        - button "Emergency guidance" [ref=f1e145] [cursor=pointer]
+    - generic [ref=f1e148]:
+      - text: HOW WE WORK
+      - generic [ref=f1e149]:
+        - generic [ref=f1e150]:
+          - generic [ref=f1e151]: Service
+          - text: Maintenance and repair support
+        - generic [ref=f1e152]:
+          - generic [ref=f1e153]: Safety
+          - text: Careful issue review
+        - generic [ref=f1e154]:
+          - generic [ref=f1e155]: Clarity
+          - text: Clear communication
+        - generic [ref=f1e156]:
+          - generic [ref=f1e157]: Planning
+          - text: Practical next steps
+  - contentinfo [ref=f1e158]:
+    - generic [ref=f1e159]:
+      - link "V VALOR LIFT SERVICE & MAINTENANCE" [ref=f1e160] [cursor=pointer]:
+        - /url: ""
+        - generic [ref=f1e161]: V
+        - strong [ref=f1e162]:
+          - text: VALOR
+          - generic [ref=f1e163]: LIFT SERVICE & MAINTENANCE
+      - heading [level=2] [ref=f1e164]:
+        - text: Keeping people
+        - emphasis [ref=f1e165]: moving safely.
+      - paragraph [ref=f1e166]: Engineering trust through dependable lift installation, maintenance and safety service.
+      - link "Lift service enquiries" [ref=f1e167] [cursor=pointer]:
+        - /url: tel:+917799883994
+    - generic [ref=f1e170]:
+      - generic [ref=f1e171]: Services
+      - link "Installation" [ref=f1e172] [cursor=pointer]:
+        - /url: services
+      - link "AMC maintenance" [ref=f1e173] [cursor=pointer]:
+        - /url: services
+      - link "Repairs and breakdown support" [ref=f1e174] [cursor=pointer]:
+        - /url: services
+      - link "Modernization" [ref=f1e175] [cursor=pointer]:
+        - /url: services
+      - link "Lift safety inspection" [ref=f1e176] [cursor=pointer]:
+        - /url: safety
+      - link "Spare parts" [ref=f1e177] [cursor=pointer]:
+        - /url: services
+    - generic [ref=f1e178]:
+      - generic [ref=f1e179]: Company
+      - link "About Valor" [ref=f1e180] [cursor=pointer]:
+        - /url: about
+      - link "Projects" [ref=f1e181] [cursor=pointer]:
+        - /url: projects
+      - link "Safety center" [ref=f1e182] [cursor=pointer]:
+        - /url: safety
+      - link "Contact us" [ref=f1e183] [cursor=pointer]:
+        - /url: contact
+      - link "Request service" [ref=f1e184] [cursor=pointer]:
+        - /url: request-service
+    - generic [ref=f1e185]:
+      - generic [ref=f1e186]: Talk to us
+      - link "+91 77998 83994" [ref=f1e187] [cursor=pointer]:
+        - /url: tel:+917799883994
+      - link "WhatsApp Valor" [ref=f1e190] [cursor=pointer]:
+        - /url: https://wa.me/917799883994?text=Hello%20Valor%20Lift%2C%20I%20need%20service%20support.
+      - link "services@valorliftservices.com" [ref=f1e193] [cursor=pointer]:
+        - /url: mailto:services@valorliftservices.com
+      - paragraph [ref=f1e194]: Contact us to confirm coverage and office hours
+    - generic [ref=f1e195]:
+      - generic [ref=f1e196]: © 2026 Valor Lift Service & Maintenance
+      - generic [ref=f1e197]: Engineering trust. Moving people safely.
+      - generic [ref=f1e198]:
+        - link "Privacy" [ref=f1e199] [cursor=pointer]:
+          - /url: privacy
+        - text: ·
+        - link "Cookies" [ref=f1e200] [cursor=pointer]:
+          - /url: cookies
+        - text: ·
+        - link "Terms" [ref=f1e201] [cursor=pointer]:
+          - /url: terms
+```

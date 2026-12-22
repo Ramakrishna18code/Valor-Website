@@ -1,0 +1,6 @@
+/* Phase 3.3: evidence-led contrast corrections. */
+:root { --steel: #5f6d67; --amber: #ad7300; }
+.hero-photo { background-image: linear-gradient(#173d3288,#173d32cc), image-set(url('/hero-lift.avif') type('image/avif'), url('/hero-lift.webp') type('image/webp'), url('/hero-lift.jpg') type('image/jpeg')); }
+.service-panels article > span { color: #8e5d00; }
+.safety-copy .eyebrow { color: #b7caba; }
+.eco p { color: #52605a; }
